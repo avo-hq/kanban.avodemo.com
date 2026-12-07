@@ -144,7 +144,7 @@ GEM
       activerecord (>= 6.0.0)
       activesupport (>= 6.0.0)
     ast (2.4.3)
-    avo (4.5.2)
+    avo (4.5.4)
       actionview (>= 6.1)
       active_link_to
       activerecord (>= 6.1)
@@ -537,7 +537,7 @@ CHECKSUMS
   addressable (2.10.0) sha256=5e13b9c001adf01dd65ad6e0d2a91d2bc07885c0ff2b83f48cbcd95e08d9de62
   annotaterb (4.26.0) sha256=f884a1cca92f7894b8b9efc1505cad597e6b666ed4295037ee7f5a34a33c9516
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
-  avo (4.5.2) sha256=eebe150b7b7487013fb905d46a111dfc6d487fa7c7336e90cf065161813b0d5c
+  avo (4.5.4) sha256=d4f057b3ec717f641b71048da655e83f7c9b6d0048053fc61a1a5d013b2ba3f8
   avo-advanced_search (4.5.0) sha256=46f2954e9c9e3906478a94a7c36f55d5c3934d82aa7457975622c0ff73473e32
   avo-authorization (4.5.0) sha256=bda78e61f878344ab8052e86f16136597febfab66470314b3a1d1019ba96b6be
   avo-custom_controls (4.5.0) sha256=835d6e996d2bccb2a0f80c11f25b5d9b06eecf6e6ce47d50855326f7aea0e2f4
