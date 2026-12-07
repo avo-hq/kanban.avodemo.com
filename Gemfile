@@ -1,7 +1,9 @@
 source "https://rubygems.org"
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
-gem "rails", "~> 7.2.1"
+gem "rails", "~> 8.1.4"
+# json 3 reads a JSON column that repeats a key as nil, and older Avo 4 releases could write those.
+gem "json", "< 3"
 # The original asset pipeline for Rails [https://github.com/rails/sprockets-rails]
 gem "sprockets-rails"
 # Use sqlite3 as the database for Active Record
@@ -46,6 +48,7 @@ group :development, :test do
 end
 
 group :development do
+  gem "annotaterb"
   # Use console on exceptions pages [https://github.com/rails/web-console]
   gem "web-console"
 end
@@ -59,20 +62,21 @@ end
 gem "avo", "> 4.0.10"
 
 source "https://packager.dev/avo-hq/" do
-  gem "avo-dashboards", "4.0.0"
-  gem "avo-menu", "4.0.0"
-  gem "avo-advanced_search", "4.0.0"
-  gem "avo-authorization", "4.0.0"
-  gem "avo-record_reordering", "4.0.0"
-  gem "avo-scopes", "4.0.0"
-  gem "avo-custom_controls", "4.0.0"
-  gem "avo-dynamic_filters", "4.0.0"
-  gem "avo-nested", "4.0.0"
-  gem "avo-kanban", "4.0.0"
+  gem "avo-dashboards"
+  gem "avo-menu"
+  gem "avo-advanced_search"
+  gem "avo-authorization"
+  gem "avo-record_reordering"
+  gem "avo-scopes"
+  gem "avo-custom_controls"
+  gem "avo-dynamic_filters"
+  gem "avo-nested"
+  gem "avo-kanban"
 end
 
-gem "devise", "~> 4.9"
-gem "annotate", "~> 3.2"
+# avo-dynamic_filters 4.5 configures Ransack at boot without requiring it, so development fails without this.
+gem "ransack"
+gem "devise", "~> 5.0"
 gem "progressbar", "~> 1.13"
 gem "dotenv-rails", "~> 2.8", ">= 2.8.1"
 gem "factory_bot_rails", "~> 6.2"
