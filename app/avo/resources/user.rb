@@ -15,5 +15,7 @@ class Avo::Resources::User < Avo::BaseResource
     field :slug, as: :text
     field :active, as: :boolean
     field :email, as: :text
+    # avo-kanban 4.3.2 moves a card by writing the board's property (status) through this resource's fields.
+    field :status, as: :text, disabled: true
   end
 end
