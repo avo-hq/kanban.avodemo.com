@@ -25,9 +25,9 @@ GEM
       ransack (>= 4.2.0)
       view_component (>= 3.7.0)
       zeitwerk (>= 2.6.12)
-    avo-kanban (4.5.2)
+    avo-kanban (4.5.3)
       acts_as_list (~> 1.1)
-      avo (>= 4.5.7)
+      avo (>= 4.5.8)
       avo-licensing (>= 4.5.0)
       hotwire_combobox (~> 0.4.0)
     avo-licensing (4.5.0)
@@ -144,7 +144,7 @@ GEM
       activerecord (>= 6.0.0)
       activesupport (>= 6.0.0)
     ast (2.4.3)
-    avo (4.5.7)
+    avo (4.5.8)
       actionview (>= 6.1)
       active_link_to
       activerecord (>= 6.1)
@@ -537,14 +537,14 @@ CHECKSUMS
   addressable (2.10.0) sha256=5e13b9c001adf01dd65ad6e0d2a91d2bc07885c0ff2b83f48cbcd95e08d9de62
   annotaterb (4.26.0) sha256=f884a1cca92f7894b8b9efc1505cad597e6b666ed4295037ee7f5a34a33c9516
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
-  avo (4.5.7) sha256=affa73479fe2dbcc8926920ed09c123c472a156053093ed1beb3dc7d1c045f23
+  avo (4.5.8) sha256=0608b0b81b47d3bce62acd63365f673c270295da88840b6b06f6314f4c4cf609
   avo-advanced_search (4.5.0) sha256=46f2954e9c9e3906478a94a7c36f55d5c3934d82aa7457975622c0ff73473e32
   avo-authorization (4.5.0) sha256=bda78e61f878344ab8052e86f16136597febfab66470314b3a1d1019ba96b6be
   avo-custom_controls (4.5.0) sha256=835d6e996d2bccb2a0f80c11f25b5d9b06eecf6e6ce47d50855326f7aea0e2f4
   avo-dashboards (4.5.0) sha256=db4fec6dd9a8781ce6d962a91fff54c4c4091cb4aabfb577bae7043bf8af29bd
   avo-dynamic_filters (4.5.0) sha256=ce0b8211dce6757b499a11d0171eec251ab2c1266126f70b07489f8a1beb6716
   avo-icons (0.1.5) sha256=e9f03c268d52bb0dedf7530bfb0e968c2ef79bf9aa911c86b65364c16ae7ffc5
-  avo-kanban (4.5.2) sha256=57a9e6632eb059ce532703d49ad4615cf0afa29fb49228cbe3716a5f40265bcc
+  avo-kanban (4.5.3) sha256=ccfa0d43da4334e1b816206862f229857ace5259a4cc5c8192bcd5b4e76cdeb4
   avo-licensing (4.5.0) sha256=40af4dd75d90c3ecd2b88a46383f638ed43c853b2a66e1e8955250ecb80611b8
   avo-menu (4.5.0) sha256=8432fae54ab661cf6a7fceb13ae411bec1f28e788e38b2151e89ff6f881071a2
   avo-nested (4.5.0) sha256=a927c14ac87eea2223e2f52c62069207763f97feddcf9563411a02384e2f2676
