@@ -1,6 +1,9 @@
 GEM
   remote: https://packager.dev/avo-hq/
   specs:
+    acts_as_list (1.2.6)
+      activerecord (>= 6.1)
+      activesupport (>= 6.1)
     avo-advanced_search (4.5.0)
       avo (>= 4.5.0)
       avo-licensing (>= 4.5.0)
@@ -25,13 +28,13 @@ GEM
       ransack (>= 4.2.0)
       view_component (>= 3.7.0)
       zeitwerk (>= 2.6.12)
-    avo-kanban (4.5.3)
+    avo-kanban (4.5.4)
       acts_as_list (~> 1.1)
-      avo (>= 4.5.8)
-      avo-licensing (>= 4.5.0)
+      avo (>= 4.5.12)
+      avo-licensing (>= 4.5.1)
       hotwire_combobox (~> 0.4.0)
-    avo-licensing (4.5.0)
-      avo (>= 4.5.0)
+    avo-licensing (4.5.1)
+      avo (>= 4.5.10)
       zeitwerk (>= 2.6.12)
     avo-menu (4.5.0)
       avo (>= 4.5.0)
@@ -54,6 +57,17 @@ GEM
       turbo-rails
       view_component (>= 3.7.0)
       zeitwerk (>= 2.6.12)
+    docile (1.4.1)
+    hotwire_combobox (0.4.1)
+      platform_agent (>= 1.0.1)
+      rails (>= 7.0.7.2)
+      stimulus-rails (>= 1.2)
+      turbo-rails (>= 1.2)
+    view_component (4.25.0)
+      actionview (>= 7.1.0)
+      activesupport (>= 7.1.0)
+      prism (>= 1.0)
+    zeitwerk (2.8.2)
 
 GEM
   remote: https://rubygems.org/
@@ -135,16 +149,13 @@ GEM
       securerandom (>= 0.3)
       tzinfo (~> 2.0, >= 2.0.5)
       uri (>= 0.13.1)
-    acts_as_list (1.2.6)
-      activerecord (>= 6.1)
-      activesupport (>= 6.1)
     addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     annotaterb (4.26.0)
       activerecord (>= 6.0.0)
       activesupport (>= 6.0.0)
     ast (2.4.3)
-    avo (4.5.8)
+    avo (4.5.12)
       actionview (>= 6.1)
       active_link_to
       activerecord (>= 6.1)
@@ -195,7 +206,6 @@ GEM
       railties (>= 7.0)
       responders
       warden (~> 1.2.3)
-    docile (1.4.1)
     dotenv (2.8.1)
     dotenv-rails (2.8.1)
       dotenv (= 2.8.1)
@@ -212,11 +222,6 @@ GEM
       i18n (>= 1.8.11, < 2)
     globalid (1.3.0)
       activesupport (>= 6.1)
-    hotwire_combobox (0.4.1)
-      platform_agent (>= 1.0.1)
-      rails (>= 7.0.7.2)
-      stimulus-rails (>= 1.2)
-      turbo-rails (>= 1.2)
     i18n (1.14.8)
       concurrent-ruby (~> 1.0)
     importmap-rails (2.2.3)
@@ -443,10 +448,6 @@ GEM
     unicode-emoji (4.2.0)
     uri (1.1.1)
     useragent (0.16.11)
-    view_component (4.25.0)
-      actionview (>= 7.1.0)
-      activesupport (>= 7.1.0)
-      prism (>= 1.0)
     warden (1.2.9)
       rack (>= 2.0.9)
     web-console (4.2.1)
@@ -464,7 +465,6 @@ GEM
     xpath (3.2.0)
       nokogiri (~> 1.8)
     yaml (0.4.0)
-    zeitwerk (2.8.2)
 
 PLATFORMS
   aarch64-linux
@@ -533,19 +533,19 @@ CHECKSUMS
   activerecord (8.1.4.1) sha256=bd65599ca0b5d210937f835d42c7aff69d271741c75aab022730be6cbce67e87
   activestorage (8.1.4.1) sha256=0f4e2f114f3584723a80a2c089aacc6170e765a0b2c385c9782e26ed78f05c66
   activesupport (8.1.4.1) sha256=16ac4f341ca65c85a1fcdb8ac73f68891aae9e3c4a6f9c3a27daed8b00017ed7
-  acts_as_list (1.2.6) sha256=8345380900b7bee620c07ad00991ccee59af3d8c9e8574f426e321da2865fdc8
+  acts_as_list (1.2.6)
   addressable (2.10.0) sha256=5e13b9c001adf01dd65ad6e0d2a91d2bc07885c0ff2b83f48cbcd95e08d9de62
   annotaterb (4.26.0) sha256=f884a1cca92f7894b8b9efc1505cad597e6b666ed4295037ee7f5a34a33c9516
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
-  avo (4.5.8) sha256=0608b0b81b47d3bce62acd63365f673c270295da88840b6b06f6314f4c4cf609
+  avo (4.5.12) sha256=9d98feae138de9f70cd1e9e00f6016ee7a445f45faa1c8a2626fd6847231c597
   avo-advanced_search (4.5.0) sha256=46f2954e9c9e3906478a94a7c36f55d5c3934d82aa7457975622c0ff73473e32
   avo-authorization (4.5.0) sha256=bda78e61f878344ab8052e86f16136597febfab66470314b3a1d1019ba96b6be
   avo-custom_controls (4.5.0) sha256=835d6e996d2bccb2a0f80c11f25b5d9b06eecf6e6ce47d50855326f7aea0e2f4
   avo-dashboards (4.5.0) sha256=db4fec6dd9a8781ce6d962a91fff54c4c4091cb4aabfb577bae7043bf8af29bd
   avo-dynamic_filters (4.5.0) sha256=ce0b8211dce6757b499a11d0171eec251ab2c1266126f70b07489f8a1beb6716
   avo-icons (0.1.5) sha256=e9f03c268d52bb0dedf7530bfb0e968c2ef79bf9aa911c86b65364c16ae7ffc5
-  avo-kanban (4.5.3) sha256=ccfa0d43da4334e1b816206862f229857ace5259a4cc5c8192bcd5b4e76cdeb4
-  avo-licensing (4.5.0) sha256=40af4dd75d90c3ecd2b88a46383f638ed43c853b2a66e1e8955250ecb80611b8
+  avo-kanban (4.5.4) sha256=9e7dce4b7641044aeb45176c86722edd79e0a3cccf95bc09ada980c3ece41b78
+  avo-licensing (4.5.1) sha256=c9ba336853aab20db21093c876091c1c045280d5586273104a6d3a77b0b4aadc
   avo-menu (4.5.0) sha256=8432fae54ab661cf6a7fceb13ae411bec1f28e788e38b2151e89ff6f881071a2
   avo-nested (4.5.0) sha256=a927c14ac87eea2223e2f52c62069207763f97feddcf9563411a02384e2f2676
   avo-record_reordering (4.5.0) sha256=0e4c5bcb5dc96789108cc547288e78b67b86343509ecb756c58c4a127f1f0cd0
@@ -566,7 +566,7 @@ CHECKSUMS
   date (3.5.1) sha256=750d06384d7b9c15d562c76291407d89e368dda4d4fff957eb94962d325a0dc0
   debug (1.11.1) sha256=2e0b0ac6119f2207a6f8ac7d4a73ca8eb4e440f64da0a3136c30343146e952b6
   devise (5.0.4) sha256=d605f2b85854e74e56ee789e2d398702bc2d06e6bcd894717a670a3199c74cc1
-  docile (1.4.1) sha256=96159be799bfa73cdb721b840e9802126e4e03dfc26863db73647204c727f21e
+  docile (1.4.1)
   dotenv (2.8.1) sha256=c5944793349ae03c432e1780a2ca929d60b88c7d14d52d630db0508c3a8a17d8
   dotenv-rails (2.8.1) sha256=b05b81b7f4e51d1359e218d92279db1d84b12440f7118c9df19b5dfffb620f6c
   drb (2.2.3) sha256=0b00d6fdb50995fe4a45dea13663493c841112e4068656854646f418fda13373
@@ -576,7 +576,7 @@ CHECKSUMS
   factory_bot_rails (6.5.1) sha256=d3cc4851eae4dea8a665ec4a4516895045e710554d2b5ac9e68b94d351bc6d68
   faker (3.6.1) sha256=c513d23c1d26b426283e913b25e0b714576011d7c1ad368a9ac6ea2113a1ccde
   globalid (1.3.0) sha256=05c639ad6eb4594522a0b07983022f04aa7254626ab69445a0e493aa3786ff11
-  hotwire_combobox (0.4.1) sha256=2d94741801f6e9814315fd7a36ee192da7e57e62c9eac7e3d2ed577bc2f73607
+  hotwire_combobox (0.4.1)
   i18n (1.14.8) sha256=285778639134865c5e0f6269e0b818256017e8cde89993fdfcbfb64d088824a5
   importmap-rails (2.2.3) sha256=7101be2a4dc97cf1558fb8f573a718404c5f6bcfe94f304bf1f39e444feeb16a
   inline_svg (1.10.0) sha256=5b652934236fd9f8adc61f3fd6e208b7ca3282698b19f28659971da84bf9a10f
@@ -675,7 +675,7 @@ CHECKSUMS
   unicode-emoji (4.2.0) sha256=519e69150f75652e40bf736106cfbc8f0f73aa3fb6a65afe62fefa7f80b0f80f
   uri (1.1.1) sha256=379fa58d27ffb1387eaada68c749d1426738bd0f654d812fcc07e7568f5c57c6
   useragent (0.16.11) sha256=700e6413ad4bb954bb63547fa098dddf7b0ebe75b40cc6f93b8d54255b173844
-  view_component (4.25.0) sha256=c6acf5d257dded3c9afc3b3c4d10c92e06ec1ba42d382028d1f30e3efc41b1f5
+  view_component (4.25.0)
   warden (1.2.9) sha256=46684f885d35a69dbb883deabf85a222c8e427a957804719e143005df7a1efd0
   web-console (4.2.1) sha256=e7bcf37a10ea2b4ec4281649d1cee461b32232d0a447e82c786e6841fd22fe20
   websocket (1.2.11) sha256=b7e7a74e2410b5e85c25858b26b3322f29161e300935f70a0e0d3c35e0462737
@@ -684,7 +684,7 @@ CHECKSUMS
   whenever (1.1.2) sha256=af139a25cf6b5c7d2122686724c0b9a4a7495135a1f79a404e29f4cce48abd83
   xpath (3.2.0) sha256=6dfda79d91bb3b949b947ecc5919f042ef2f399b904013eb3ef6d20dd3a4082e
   yaml (0.4.0) sha256=240e69d1e6ce3584d6085978719a0faa6218ae426e034d8f9b02fb54d3471942
-  zeitwerk (2.8.2) sha256=7212a61311083c604184b1ea2574b9aa05cd14f855a0841c06985cabe9181d12
+  zeitwerk (2.8.2)
 
 BUNDLED WITH
   4.0.4
