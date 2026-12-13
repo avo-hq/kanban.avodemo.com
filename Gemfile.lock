@@ -1,56 +1,56 @@
 GEM
   remote: https://packager.dev/avo-hq/
   specs:
-    avo-advanced_search (4.5.0)
-      avo (>= 4.5.0)
-      avo-licensing (>= 4.5.0)
+    avo-advanced_search (4.5.2)
+      avo (>= 4.5.18)
+      avo-licensing (>= 4.5.1)
       turbo-rails
       view_component (>= 3.7.0)
       zeitwerk (>= 2.6.12)
-    avo-authorization (4.5.0)
-      avo (>= 4.5.0)
-      avo-licensing (>= 4.5.0)
-    avo-custom_controls (4.5.0)
-      avo (>= 4.5.0)
-      avo-licensing (>= 4.5.0)
-    avo-dashboards (4.5.0)
-      avo (>= 4.5.0)
-      avo-licensing (>= 4.5.0)
+    avo-authorization (4.5.2)
+      avo (>= 4.5.18)
+      avo-licensing (>= 4.5.1)
+    avo-custom_controls (4.5.2)
+      avo (>= 4.5.18)
+      avo-licensing (>= 4.5.1)
+    avo-dashboards (4.5.2)
+      avo (>= 4.5.18)
+      avo-licensing (>= 4.5.1)
       turbo-rails
       view_component (>= 3.7.0)
       zeitwerk (>= 2.6.12)
-    avo-dynamic_filters (4.5.0)
-      avo (>= 4.5.0)
-      avo-licensing (>= 4.5.0)
+    avo-dynamic_filters (4.5.2)
+      avo (>= 4.5.18)
+      avo-licensing (>= 4.5.1)
       ransack (>= 4.2.0)
       view_component (>= 3.7.0)
       zeitwerk (>= 2.6.12)
-    avo-kanban (4.5.4)
+    avo-kanban (4.5.6)
       acts_as_list (~> 1.1)
-      avo (>= 4.5.12)
+      avo (>= 4.5.18)
       avo-licensing (>= 4.5.1)
       hotwire_combobox (~> 0.4.0)
     avo-licensing (4.5.1)
       avo (>= 4.5.10)
       zeitwerk (>= 2.6.12)
-    avo-menu (4.5.0)
-      avo (>= 4.5.0)
-      avo-licensing (>= 4.5.0)
+    avo-menu (4.5.2)
+      avo (>= 4.5.18)
+      avo-licensing (>= 4.5.1)
       docile
       zeitwerk (>= 2.6.12)
-    avo-nested (4.5.0)
-      avo (>= 4.5.0)
-      avo-licensing (>= 4.5.0)
+    avo-nested (4.5.5)
+      avo (>= 4.5.18)
+      avo-licensing (>= 4.5.1)
       zeitwerk (>= 2.6.12)
-    avo-record_reordering (4.5.0)
-      avo (>= 4.5.0)
-      avo-licensing (>= 4.5.0)
+    avo-record_reordering (4.5.2)
+      avo (>= 4.5.18)
+      avo-licensing (>= 4.5.1)
       turbo-rails
       view_component (>= 3.7.0)
       zeitwerk (>= 2.6.12)
-    avo-scopes (4.5.0)
-      avo (>= 4.5.0)
-      avo-licensing (>= 4.5.0)
+    avo-scopes (4.5.2)
+      avo (>= 4.5.18)
+      avo-licensing (>= 4.5.1)
       turbo-rails
       view_component (>= 3.7.0)
       zeitwerk (>= 2.6.12)
@@ -144,7 +144,7 @@ GEM
       activerecord (>= 6.0.0)
       activesupport (>= 6.0.0)
     ast (2.4.3)
-    avo (4.5.12)
+    avo (4.5.18)
       actionview (>= 6.1)
       active_link_to
       activerecord (>= 6.1)
@@ -537,19 +537,19 @@ CHECKSUMS
   addressable (2.10.0) sha256=5e13b9c001adf01dd65ad6e0d2a91d2bc07885c0ff2b83f48cbcd95e08d9de62
   annotaterb (4.26.0) sha256=f884a1cca92f7894b8b9efc1505cad597e6b666ed4295037ee7f5a34a33c9516
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
-  avo (4.5.12) sha256=9d98feae138de9f70cd1e9e00f6016ee7a445f45faa1c8a2626fd6847231c597
-  avo-advanced_search (4.5.0) sha256=46f2954e9c9e3906478a94a7c36f55d5c3934d82aa7457975622c0ff73473e32
-  avo-authorization (4.5.0) sha256=bda78e61f878344ab8052e86f16136597febfab66470314b3a1d1019ba96b6be
-  avo-custom_controls (4.5.0) sha256=835d6e996d2bccb2a0f80c11f25b5d9b06eecf6e6ce47d50855326f7aea0e2f4
-  avo-dashboards (4.5.0) sha256=db4fec6dd9a8781ce6d962a91fff54c4c4091cb4aabfb577bae7043bf8af29bd
-  avo-dynamic_filters (4.5.0) sha256=ce0b8211dce6757b499a11d0171eec251ab2c1266126f70b07489f8a1beb6716
+  avo (4.5.18) sha256=5efdc1fcf2c8c20f635c20ab98c9686a8711fec24529060e905fb016f431e157
+  avo-advanced_search (4.5.2) sha256=bdcbc76f51626b59a71e5d0c53481d469be336dfd8f67640ddc01c4275e8249f
+  avo-authorization (4.5.2) sha256=2133df1cc641d29f1b7a0cf6dcbd142cf8bf4f9c46035d800308035eef64f7f2
+  avo-custom_controls (4.5.2) sha256=13a7851a323c70984122379a2fdb9715e004031e55024650380e9bf732fb6983
+  avo-dashboards (4.5.2) sha256=176b0802f2c0770a8f143b966389447e9ca7bd2e6d1f521d236c16b24d9054ec
+  avo-dynamic_filters (4.5.2) sha256=b4347640ba4cd2057d4540c6d749bfc8cbd080f179d2dc7872d8bad021607ebc
   avo-icons (0.1.5) sha256=e9f03c268d52bb0dedf7530bfb0e968c2ef79bf9aa911c86b65364c16ae7ffc5
-  avo-kanban (4.5.4) sha256=9e7dce4b7641044aeb45176c86722edd79e0a3cccf95bc09ada980c3ece41b78
+  avo-kanban (4.5.6) sha256=be03d5722f3a26adccb2f995153e48bb45655d863b3b38ef84ffb449faed7da7
   avo-licensing (4.5.1) sha256=c9ba336853aab20db21093c876091c1c045280d5586273104a6d3a77b0b4aadc
-  avo-menu (4.5.0) sha256=8432fae54ab661cf6a7fceb13ae411bec1f28e788e38b2151e89ff6f881071a2
-  avo-nested (4.5.0) sha256=a927c14ac87eea2223e2f52c62069207763f97feddcf9563411a02384e2f2676
-  avo-record_reordering (4.5.0) sha256=0e4c5bcb5dc96789108cc547288e78b67b86343509ecb756c58c4a127f1f0cd0
-  avo-scopes (4.5.0) sha256=57042b5fd502fb280d64fa05ae4192487a4146053384293c54f7572aca3c1543
+  avo-menu (4.5.2) sha256=16f3a2a995d21aac59110fafffe83dbaabe5d416eba029104619bd87fe808da7
+  avo-nested (4.5.5) sha256=4bbc60468f65d0c22957608ac6d6c26a61b410fba1415b2f1af50d4fdb1db496
+  avo-record_reordering (4.5.2) sha256=8d62584e5aea72821b94203bf3018bff4831c5d1ef86be9e2904305177b44e80
+  avo-scopes (4.5.2) sha256=263c141ed3ef4312b5ae4031e8b2568aed839375aaf7f3eb78faf1b9c5790ecb
   base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
   bcrypt (3.1.22) sha256=1f0072e88c2d705d94aff7f2c5cb02eb3f1ec4b8368671e19112527489f29032
   bigdecimal (4.1.2) sha256=53d217666027eab4280346fba98e7d5b66baaae1b9c3c1c0ffe89d48188a3fbd
