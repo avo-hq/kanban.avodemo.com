@@ -1,14 +1,14 @@
 GEM
   remote: https://packager.dev/avo-hq/
   specs:
-    avo-advanced_search (4.5.2)
-      avo (>= 4.5.18)
+    avo-advanced_search (4.5.3)
+      avo (>= 4.5.22)
       avo-licensing (>= 4.5.1)
       turbo-rails
       view_component (>= 3.7.0)
       zeitwerk (>= 2.6.12)
-    avo-authorization (4.5.2)
-      avo (>= 4.5.18)
+    avo-authorization (4.5.3)
+      avo (>= 4.5.25)
       avo-licensing (>= 4.5.1)
     avo-custom_controls (4.5.2)
       avo (>= 4.5.18)
@@ -48,8 +48,8 @@ GEM
       turbo-rails
       view_component (>= 3.7.0)
       zeitwerk (>= 2.6.12)
-    avo-scopes (4.5.2)
-      avo (>= 4.5.18)
+    avo-scopes (4.5.3)
+      avo (>= 4.5.19)
       avo-licensing (>= 4.5.1)
       turbo-rails
       view_component (>= 3.7.0)
@@ -144,7 +144,7 @@ GEM
       activerecord (>= 6.0.0)
       activesupport (>= 6.0.0)
     ast (2.4.3)
-    avo (4.5.18)
+    avo (4.5.25)
       actionview (>= 6.1)
       active_link_to
       activerecord (>= 6.1)
@@ -537,9 +537,9 @@ CHECKSUMS
   addressable (2.10.0) sha256=5e13b9c001adf01dd65ad6e0d2a91d2bc07885c0ff2b83f48cbcd95e08d9de62
   annotaterb (4.26.0) sha256=f884a1cca92f7894b8b9efc1505cad597e6b666ed4295037ee7f5a34a33c9516
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
-  avo (4.5.18) sha256=5efdc1fcf2c8c20f635c20ab98c9686a8711fec24529060e905fb016f431e157
-  avo-advanced_search (4.5.2) sha256=bdcbc76f51626b59a71e5d0c53481d469be336dfd8f67640ddc01c4275e8249f
-  avo-authorization (4.5.2) sha256=2133df1cc641d29f1b7a0cf6dcbd142cf8bf4f9c46035d800308035eef64f7f2
+  avo (4.5.25) sha256=f97c5ea605af42eaf11fcd1142fe61b460e6a4b5104d4d930fb703ba4734b331
+  avo-advanced_search (4.5.3) sha256=df82d863bc9b2802912e7613bf30e9f99cbbc8b88553119fc8533aea5b549058
+  avo-authorization (4.5.3) sha256=9c200507736098eca37664b48e8dd72ca0c3fcfe21e6ad0a2256a8c59cbb82da
   avo-custom_controls (4.5.2) sha256=13a7851a323c70984122379a2fdb9715e004031e55024650380e9bf732fb6983
   avo-dashboards (4.5.2) sha256=176b0802f2c0770a8f143b966389447e9ca7bd2e6d1f521d236c16b24d9054ec
   avo-dynamic_filters (4.5.2) sha256=b4347640ba4cd2057d4540c6d749bfc8cbd080f179d2dc7872d8bad021607ebc
@@ -549,7 +549,7 @@ CHECKSUMS
   avo-menu (4.5.2) sha256=16f3a2a995d21aac59110fafffe83dbaabe5d416eba029104619bd87fe808da7
   avo-nested (4.5.5) sha256=4bbc60468f65d0c22957608ac6d6c26a61b410fba1415b2f1af50d4fdb1db496
   avo-record_reordering (4.5.2) sha256=8d62584e5aea72821b94203bf3018bff4831c5d1ef86be9e2904305177b44e80
-  avo-scopes (4.5.2) sha256=263c141ed3ef4312b5ae4031e8b2568aed839375aaf7f3eb78faf1b9c5790ecb
+  avo-scopes (4.5.3) sha256=82963334d69cf900a0db6c8b322bdbf44a220e3faa9fe275c6e2d94ce671ece6
   base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
   bcrypt (3.1.22) sha256=1f0072e88c2d705d94aff7f2c5cb02eb3f1ec4b8368671e19112527489f29032
   bigdecimal (4.1.2) sha256=53d217666027eab4280346fba98e7d5b66baaae1b9c3c1c0ffe89d48188a3fbd
