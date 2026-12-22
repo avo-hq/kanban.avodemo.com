@@ -7,8 +7,8 @@ GEM
       turbo-rails
       view_component (>= 3.7.0)
       zeitwerk (>= 2.6.12)
-    avo-authorization (4.5.3)
-      avo (>= 4.5.25)
+    avo-authorization (4.5.4)
+      avo (>= 4.5.27)
       avo-licensing (>= 4.5.1)
     avo-custom_controls (4.5.2)
       avo (>= 4.5.18)
@@ -30,8 +30,8 @@ GEM
       avo (>= 4.5.18)
       avo-licensing (>= 4.5.1)
       hotwire_combobox (~> 0.4.0)
-    avo-licensing (4.5.1)
-      avo (>= 4.5.10)
+    avo-licensing (4.5.2)
+      avo (>= 4.5.27)
       zeitwerk (>= 2.6.12)
     avo-menu (4.5.2)
       avo (>= 4.5.18)
@@ -144,7 +144,7 @@ GEM
       activerecord (>= 6.0.0)
       activesupport (>= 6.0.0)
     ast (2.4.3)
-    avo (4.5.25)
+    avo (4.5.27)
       actionview (>= 6.1)
       active_link_to
       activerecord (>= 6.1)
@@ -537,15 +537,15 @@ CHECKSUMS
   addressable (2.10.0) sha256=5e13b9c001adf01dd65ad6e0d2a91d2bc07885c0ff2b83f48cbcd95e08d9de62
   annotaterb (4.26.0) sha256=f884a1cca92f7894b8b9efc1505cad597e6b666ed4295037ee7f5a34a33c9516
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
-  avo (4.5.25) sha256=f97c5ea605af42eaf11fcd1142fe61b460e6a4b5104d4d930fb703ba4734b331
+  avo (4.5.27) sha256=54675c9c054c998e92adb247b49b1279ea2463f3c9faa4339e1eabc587f2cfdb
   avo-advanced_search (4.5.3) sha256=df82d863bc9b2802912e7613bf30e9f99cbbc8b88553119fc8533aea5b549058
-  avo-authorization (4.5.3) sha256=9c200507736098eca37664b48e8dd72ca0c3fcfe21e6ad0a2256a8c59cbb82da
+  avo-authorization (4.5.4) sha256=b8ba1da478f7203f9dc78d570c8452e2f0ad9032891e86aa2c85dcd4b62eb8f6
   avo-custom_controls (4.5.2) sha256=13a7851a323c70984122379a2fdb9715e004031e55024650380e9bf732fb6983
   avo-dashboards (4.5.2) sha256=176b0802f2c0770a8f143b966389447e9ca7bd2e6d1f521d236c16b24d9054ec
   avo-dynamic_filters (4.5.2) sha256=b4347640ba4cd2057d4540c6d749bfc8cbd080f179d2dc7872d8bad021607ebc
   avo-icons (0.1.5) sha256=e9f03c268d52bb0dedf7530bfb0e968c2ef79bf9aa911c86b65364c16ae7ffc5
   avo-kanban (4.5.6) sha256=be03d5722f3a26adccb2f995153e48bb45655d863b3b38ef84ffb449faed7da7
-  avo-licensing (4.5.1) sha256=c9ba336853aab20db21093c876091c1c045280d5586273104a6d3a77b0b4aadc
+  avo-licensing (4.5.2) sha256=830dc16cc95df708c9d83aa97cccf28c950e5e1036c965bb7a840fff28c64d8c
   avo-menu (4.5.2) sha256=16f3a2a995d21aac59110fafffe83dbaabe5d416eba029104619bd87fe808da7
   avo-nested (4.5.5) sha256=4bbc60468f65d0c22957608ac6d6c26a61b410fba1415b2f1af50d4fdb1db496
   avo-record_reordering (4.5.2) sha256=8d62584e5aea72821b94203bf3018bff4831c5d1ef86be9e2904305177b44e80
